@@ -25,7 +25,7 @@
             "name": "Carole Delga"
         },
         {
-            "currentProbability": 0.0055,
+            "currentProbability": 0.0095,
             "id": "christine-lagarde",
             "image": "images/christine-lagarde.png",
             "name": "Christine Lagarde"
@@ -43,25 +43,25 @@
             "name": "Cl\u00e9mentine Autain"
         },
         {
-            "currentProbability": 0.2665,
+            "currentProbability": 0.2705,
             "id": "david-lisnard",
             "image": "images/david-lisnard.jpg",
             "name": "David Lisnard"
         },
         {
-            "currentProbability": 0.0135,
+            "currentProbability": 0.0165,
             "id": "dominique-de-villepin",
             "image": "images/dominique-de-villepin.jpg",
             "name": "Dominique de Villepin"
         },
         {
-            "currentProbability": 0.0205,
+            "currentProbability": 0.0195,
             "id": "douard-philippe",
             "image": "images/douard-philippe.jpg",
             "name": "\u00c9douard Philippe"
         },
         {
-            "currentProbability": 0.0005,
+            "currentProbability": 0.0045,
             "id": "emmanuel-macron",
             "image": "images/emmanuel-macron.jpg",
             "name": "Emmanuel Macron"
@@ -91,7 +91,7 @@
             "name": "Fran\u00e7ois Bayrou"
         },
         {
-            "currentProbability": 0.046,
+            "currentProbability": 0.0485,
             "id": "franois-hollande",
             "image": "images/franois-hollande.jpg",
             "name": "Fran\u00e7ois Hollande"
@@ -103,7 +103,7 @@
             "name": "Fran\u00e7ois Ruffin"
         },
         {
-            "currentProbability": 0.003,
+            "currentProbability": 0.0025,
             "id": "gabriel-attal",
             "image": "images/gabriel-attal.jpg",
             "name": "Gabriel Attal"
@@ -127,7 +127,7 @@
             "name": "Jean-Luc M\u00e9lenchon"
         },
         {
-            "currentProbability": 0.0135,
+            "currentProbability": 0.0115,
             "id": "jordan-bardella",
             "image": "images/jordan-bardella.jpg",
             "name": "Jordan Bardella"
@@ -169,7 +169,7 @@
             "name": "Manuel Bompard"
         },
         {
-            "currentProbability": 0.4645,
+            "currentProbability": 0.4775,
             "id": "marine-le-pen",
             "image": "images/marine-le-pen.jpg",
             "name": "Marine Le Pen"
@@ -235,7 +235,7 @@
             "name": "Sarah Knafo"
         },
         {
-            "currentProbability": 0.0005,
+            "currentProbability": 0.0015,
             "id": "sbastien-lecornu",
             "image": "images/sbastien-lecornu.jpg",
             "name": "S\u00e9bastien Lecornu"
@@ -2063,7 +2063,15 @@
             },
             {
                 "date": "2026-12-02",
+                "probability": 0.01
+            },
+            {
+                "date": "2026-12-03",
                 "probability": 0.0055
+            },
+            {
+                "date": "2026-12-04",
+                "probability": 0.0095
             }
         ],
         "clmence-guett": [
@@ -3533,7 +3541,15 @@
             },
             {
                 "date": "2026-12-02",
-                "probability": 0.2665
+                "probability": 0.268
+            },
+            {
+                "date": "2026-12-03",
+                "probability": 0.269
+            },
+            {
+                "date": "2026-12-04",
+                "probability": 0.2705
             }
         ],
         "dominique-de-villepin": [
@@ -4631,7 +4647,15 @@
             },
             {
                 "date": "2026-12-02",
+                "probability": 0.0205
+            },
+            {
+                "date": "2026-12-03",
                 "probability": 0.0135
+            },
+            {
+                "date": "2026-12-04",
+                "probability": 0.0165
             }
         ],
         "douard-philippe": [
@@ -5417,7 +5441,11 @@
             },
             {
                 "date": "2026-12-02",
-                "probability": 0.0205
+                "probability": 0.0365
+            },
+            {
+                "date": "2026-12-03",
+                "probability": 0.0195
             }
         ],
         "emmanuel-macron": [
@@ -5428,6 +5456,10 @@
             {
                 "date": "2026-11-29",
                 "probability": 0.0005
+            },
+            {
+                "date": "2026-12-04",
+                "probability": 0.0045
             }
         ],
         "fabien-roussel": [
@@ -7281,7 +7313,15 @@
             },
             {
                 "date": "2026-12-02",
+                "probability": 0.0475
+            },
+            {
+                "date": "2026-12-03",
                 "probability": 0.046
+            },
+            {
+                "date": "2026-12-04",
+                "probability": 0.0485
             }
         ],
         "franois-ruffin": [
@@ -8741,7 +8781,15 @@
             },
             {
                 "date": "2026-12-02",
+                "probability": 0.0025
+            },
+            {
+                "date": "2026-12-03",
                 "probability": 0.003
+            },
+            {
+                "date": "2026-12-04",
+                "probability": 0.0025
             }
         ],
         "grald-darmanin": [
@@ -11061,7 +11109,11 @@
             },
             {
                 "date": "2026-12-02",
-                "probability": 0.0135
+                "probability": 0.0125
+            },
+            {
+                "date": "2026-12-03",
+                "probability": 0.0115
             }
         ],
         "juan-branco": [
@@ -13002,8 +13054,12 @@
                 "probability": 0.4545
             },
             {
-                "date": "2026-12-02",
+                "date": "2026-12-03",
                 "probability": 0.4645
+            },
+            {
+                "date": "2026-12-04",
+                "probability": 0.4775
             }
         ],
         "marine-tondelier": [
@@ -17554,6 +17610,10 @@
             {
                 "date": "2026-12-01",
                 "probability": 0.0005
+            },
+            {
+                "date": "2026-12-04",
+                "probability": 0.0015
             }
         ],
         "sgolne-royal": [
@@ -18725,7 +18785,7 @@
     },
     "metadata": {
         "iconType": "image",
-        "lastUpdate": "2026-12-02T22:40:20Z",
+        "lastUpdate": "2026-12-04T01:58:07Z",
         "totalEntrants": 47
     }
 }
