@@ -31,7 +31,7 @@
             "name": "Carole Delga"
         },
         {
-            "currentProbability": 0.0045,
+            "currentProbability": 0.0035,
             "id": "christine-lagarde",
             "image": "images/christine-lagarde.png",
             "name": "Christine Lagarde"
@@ -49,13 +49,13 @@
             "name": "Cl\u00e9mentine Autain"
         },
         {
-            "currentProbability": 0.3235,
+            "currentProbability": 0.3465,
             "id": "david-lisnard",
             "image": "images/david-lisnard.jpg",
             "name": "David Lisnard"
         },
         {
-            "currentProbability": 0.0205,
+            "currentProbability": 0.0215,
             "id": "dominique-de-villepin",
             "image": "images/dominique-de-villepin.jpg",
             "name": "Dominique de Villepin"
@@ -109,7 +109,7 @@
             "name": "Fran\u00e7ois Bayrou"
         },
         {
-            "currentProbability": 0.052,
+            "currentProbability": 0.0405,
             "id": "franois-hollande",
             "image": "images/franois-hollande.jpg",
             "name": "Fran\u00e7ois Hollande"
@@ -151,7 +151,7 @@
             "name": "Jean-Marc Jancovici"
         },
         {
-            "currentProbability": 0.0235,
+            "currentProbability": 0.018,
             "id": "jordan-bardella",
             "image": "images/jordan-bardella.jpg",
             "name": "Jordan Bardella"
@@ -199,7 +199,7 @@
             "name": "Manuel Valls"
         },
         {
-            "currentProbability": 0.4355,
+            "currentProbability": 0.4315,
             "id": "marine-le-pen",
             "image": "images/marine-le-pen.jpg",
             "name": "Marine Le Pen"
@@ -259,13 +259,13 @@
             "name": "Philippe Poutou"
         },
         {
-            "currentProbability": 0.018,
+            "currentProbability": 0.026,
             "id": "raphal-glucksmann",
             "image": "images/raphal-glucksmann.jpg",
             "name": "Rapha\u00ebl Glucksmann"
         },
         {
-            "currentProbability": 0.0015,
+            "currentProbability": 0.0005,
             "id": "ric-zemmour",
             "image": "images/ric-zemmour.jpg",
             "name": "\u00c9ric Zemmour"
@@ -277,7 +277,7 @@
             "name": "Sarah Knafo"
         },
         {
-            "currentProbability": 0.0015,
+            "currentProbability": 0.001,
             "id": "sbastien-lecornu",
             "image": "images/sbastien-lecornu.jpg",
             "name": "S\u00e9bastien Lecornu"
@@ -383,7 +383,7 @@
     },
     "metadata": {
         "iconType": "image",
-        "lastUpdate": "2026-12-12T15:38:53Z",
+        "lastUpdate": "2026-12-13T14:28:39Z",
         "totalEntrants": 54
     }
 }
