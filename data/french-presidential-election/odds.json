@@ -49,13 +49,13 @@
             "name": "Cl\u00e9mentine Autain"
         },
         {
-            "currentProbability": 0.3465,
+            "currentProbability": 0.3575,
             "id": "david-lisnard",
             "image": "images/david-lisnard.jpg",
             "name": "David Lisnard"
         },
         {
-            "currentProbability": 0.0215,
+            "currentProbability": 0.019,
             "id": "dominique-de-villepin",
             "image": "images/dominique-de-villepin.jpg",
             "name": "Dominique de Villepin"
@@ -109,7 +109,7 @@
             "name": "Fran\u00e7ois Bayrou"
         },
         {
-            "currentProbability": 0.0405,
+            "currentProbability": 0.0375,
             "id": "franois-hollande",
             "image": "images/franois-hollande.jpg",
             "name": "Fran\u00e7ois Hollande"
@@ -151,7 +151,7 @@
             "name": "Jean-Marc Jancovici"
         },
         {
-            "currentProbability": 0.018,
+            "currentProbability": 0.0175,
             "id": "jordan-bardella",
             "image": "images/jordan-bardella.jpg",
             "name": "Jordan Bardella"
@@ -199,7 +199,7 @@
             "name": "Manuel Valls"
         },
         {
-            "currentProbability": 0.4315,
+            "currentProbability": 0.4245,
             "id": "marine-le-pen",
             "image": "images/marine-le-pen.jpg",
             "name": "Marine Le Pen"
@@ -259,7 +259,7 @@
             "name": "Philippe Poutou"
         },
         {
-            "currentProbability": 0.026,
+            "currentProbability": 0.0355,
             "id": "raphal-glucksmann",
             "image": "images/raphal-glucksmann.jpg",
             "name": "Rapha\u00ebl Glucksmann"
@@ -277,7 +277,7 @@
             "name": "Sarah Knafo"
         },
         {
-            "currentProbability": 0.001,
+            "currentProbability": 0.0005,
             "id": "sbastien-lecornu",
             "image": "images/sbastien-lecornu.jpg",
             "name": "S\u00e9bastien Lecornu"
@@ -295,7 +295,7 @@
             "name": "Sylvain Durif"
         },
         {
-            "currentProbability": 0.0015,
+            "currentProbability": 0.0005,
             "id": "teddy-riner",
             "image": "images/teddy-riner.jpg",
             "name": "Teddy Riner"
@@ -383,7 +383,7 @@
     },
     "metadata": {
         "iconType": "image",
-        "lastUpdate": "2026-12-13T14:28:39Z",
+        "lastUpdate": "2026-12-14T15:39:18Z",
         "totalEntrants": 54
     }
 }
