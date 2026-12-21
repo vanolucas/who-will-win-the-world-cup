@@ -31,7 +31,7 @@
             "name": "Carole Delga"
         },
         {
-            "currentProbability": 0.0035,
+            "currentProbability": 0.0045,
             "id": "christine-lagarde",
             "image": "images/christine-lagarde.png",
             "name": "Christine Lagarde"
@@ -49,7 +49,7 @@
             "name": "Cl\u00e9mentine Autain"
         },
         {
-            "currentProbability": 0.3155,
+            "currentProbability": 0.3015,
             "id": "david-lisnard",
             "image": "images/david-lisnard.jpg",
             "name": "David Lisnard"
@@ -67,7 +67,7 @@
             "name": "\u00c9douard Philippe"
         },
         {
-            "currentProbability": 0.0045,
+            "currentProbability": 0.0055,
             "id": "emmanuel-macron",
             "image": "images/emmanuel-macron.jpg",
             "name": "Emmanuel Macron"
@@ -109,7 +109,7 @@
             "name": "Fran\u00e7ois Bayrou"
         },
         {
-            "currentProbability": 0.0275,
+            "currentProbability": 0.0325,
             "id": "franois-hollande",
             "image": "images/franois-hollande.jpg",
             "name": "Fran\u00e7ois Hollande"
@@ -121,7 +121,7 @@
             "name": "Fran\u00e7ois Ruffin"
         },
         {
-            "currentProbability": 0.004,
+            "currentProbability": 0.0035,
             "id": "gabriel-attal",
             "image": "images/gabriel-attal.jpg",
             "name": "Gabriel Attal"
@@ -139,7 +139,7 @@
             "name": "Jean Castex"
         },
         {
-            "currentProbability": 0.095,
+            "currentProbability": 0.085,
             "id": "jean-luc-mlenchon",
             "image": "images/jean-luc-mlenchon.jpg",
             "name": "Jean-Luc M\u00e9lenchon"
@@ -151,7 +151,7 @@
             "name": "Jean-Marc Jancovici"
         },
         {
-            "currentProbability": 0.0185,
+            "currentProbability": 0.017,
             "id": "jordan-bardella",
             "image": "images/jordan-bardella.jpg",
             "name": "Jordan Bardella"
@@ -199,7 +199,7 @@
             "name": "Manuel Valls"
         },
         {
-            "currentProbability": 0.4615,
+            "currentProbability": 0.468,
             "id": "marine-le-pen",
             "image": "images/marine-le-pen.jpg",
             "name": "Marine Le Pen"
@@ -259,7 +259,7 @@
             "name": "Philippe Poutou"
         },
         {
-            "currentProbability": 0.0325,
+            "currentProbability": 0.0265,
             "id": "raphal-glucksmann",
             "image": "images/raphal-glucksmann.jpg",
             "name": "Rapha\u00ebl Glucksmann"
@@ -383,7 +383,7 @@
     },
     "metadata": {
         "iconType": "image",
-        "lastUpdate": "2026-12-20T06:18:13Z",
+        "lastUpdate": "2026-12-21T07:17:40Z",
         "totalEntrants": 54
     }
 }
