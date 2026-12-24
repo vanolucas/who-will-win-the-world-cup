@@ -31,7 +31,7 @@
             "name": "Carole Delga"
         },
         {
-            "currentProbability": 0.0065,
+            "currentProbability": 0.0045,
             "id": "christine-lagarde",
             "image": "images/christine-lagarde.png",
             "name": "Christine Lagarde"
@@ -49,7 +49,7 @@
             "name": "Cl\u00e9mentine Autain"
         },
         {
-            "currentProbability": 0.3005,
+            "currentProbability": 0.303,
             "id": "david-lisnard",
             "image": "images/david-lisnard.jpg",
             "name": "David Lisnard"
@@ -115,7 +115,7 @@
             "name": "Fran\u00e7ois Bayrou"
         },
         {
-            "currentProbability": 0.037,
+            "currentProbability": 0.033,
             "id": "franois-hollande",
             "image": "images/franois-hollande.jpg",
             "name": "Fran\u00e7ois Hollande"
@@ -169,7 +169,7 @@
             "name": "Jean-Michel Fauvergue"
         },
         {
-            "currentProbability": 0.018,
+            "currentProbability": 0.0195,
             "id": "jordan-bardella",
             "image": "images/jordan-bardella.jpg",
             "name": "Jordan Bardella"
@@ -217,7 +217,7 @@
             "name": "Manuel Valls"
         },
         {
-            "currentProbability": 0.4705,
+            "currentProbability": 0.4835,
             "id": "marine-le-pen",
             "image": "images/marine-le-pen.jpg",
             "name": "Marine Le Pen"
@@ -283,7 +283,7 @@
             "name": "Philippe Poutou"
         },
         {
-            "currentProbability": 0.025,
+            "currentProbability": 0.0265,
             "id": "raphal-glucksmann",
             "image": "images/raphal-glucksmann.jpg",
             "name": "Rapha\u00ebl Glucksmann"
@@ -337,7 +337,7 @@
             "name": "Val\u00e9rie P\u00e9cresse"
         },
         {
-            "currentProbability": 0.0005,
+            "currentProbability": 0.0015,
             "id": "xavier-bertrand",
             "image": "images/xavier-bertrand.jpg",
             "name": "Xavier Bertrand"
@@ -418,7 +418,7 @@
     },
     "metadata": {
         "iconType": "image",
-        "lastUpdate": "2026-12-23T07:17:13Z",
+        "lastUpdate": "2026-12-24T07:28:00Z",
         "totalEntrants": 59
     }
 }
