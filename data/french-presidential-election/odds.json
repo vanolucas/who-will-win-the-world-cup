@@ -49,7 +49,7 @@
             "name": "Cl\u00e9mentine Autain"
         },
         {
-            "currentProbability": 0.2935,
+            "currentProbability": 0.2835,
             "id": "david-lisnard",
             "image": "images/david-lisnard.jpg",
             "name": "David Lisnard"
@@ -61,13 +61,13 @@
             "name": "Delphine Batho"
         },
         {
-            "currentProbability": 0.0105,
+            "currentProbability": 0.016,
             "id": "dominique-de-villepin",
             "image": "images/dominique-de-villepin.jpg",
             "name": "Dominique de Villepin"
         },
         {
-            "currentProbability": 0.0145,
+            "currentProbability": 0.0175,
             "id": "douard-philippe",
             "image": "images/douard-philippe.jpg",
             "name": "\u00c9douard Philippe"
@@ -115,7 +115,7 @@
             "name": "Fran\u00e7ois Bayrou"
         },
         {
-            "currentProbability": 0.049,
+            "currentProbability": 0.043,
             "id": "franois-hollande",
             "image": "images/franois-hollande.jpg",
             "name": "Fran\u00e7ois Hollande"
@@ -151,7 +151,7 @@
             "name": "Jean Lassalle"
         },
         {
-            "currentProbability": 0.105,
+            "currentProbability": 0.085,
             "id": "jean-luc-mlenchon",
             "image": "images/jean-luc-mlenchon.jpg",
             "name": "Jean-Luc M\u00e9lenchon"
@@ -169,7 +169,7 @@
             "name": "Jean-Michel Fauvergue"
         },
         {
-            "currentProbability": 0.0115,
+            "currentProbability": 0.0135,
             "id": "jordan-bardella",
             "image": "images/jordan-bardella.jpg",
             "name": "Jordan Bardella"
@@ -181,7 +181,7 @@
             "name": "Juan Branco"
         },
         {
-            "currentProbability": 0.0005,
+            "currentProbability": 0.0015,
             "id": "karim-bouamrane",
             "image": "images/karim-bouamrane.jpg",
             "name": "Karim Bouamrane"
@@ -217,7 +217,7 @@
             "name": "Manuel Valls"
         },
         {
-            "currentProbability": 0.4995,
+            "currentProbability": 0.4985,
             "id": "marine-le-pen",
             "image": "images/marine-le-pen.jpg",
             "name": "Marine Le Pen"
@@ -295,13 +295,13 @@
             "name": "\u00c9ric Zemmour"
         },
         {
-            "currentProbability": 0.0015,
+            "currentProbability": 0.0005,
             "id": "sarah-knafo",
             "image": "images/sarah-knafo.jpg",
             "name": "Sarah Knafo"
         },
         {
-            "currentProbability": 0.0005,
+            "currentProbability": 0.0015,
             "id": "sbastien-lecornu",
             "image": "images/sbastien-lecornu.jpg",
             "name": "S\u00e9bastien Lecornu"
@@ -319,7 +319,7 @@
             "name": "Sylvain Durif"
         },
         {
-            "currentProbability": 0.001,
+            "currentProbability": 0.0005,
             "id": "teddy-riner",
             "image": "images/teddy-riner.jpg",
             "name": "Teddy Riner"
@@ -418,7 +418,7 @@
     },
     "metadata": {
         "iconType": "image",
-        "lastUpdate": "2026-12-27T07:12:39Z",
+        "lastUpdate": "2026-12-28T08:06:16Z",
         "totalEntrants": 59
     }
 }
