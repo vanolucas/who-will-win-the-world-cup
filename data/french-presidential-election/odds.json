@@ -31,7 +31,7 @@
             "name": "Carole Delga"
         },
         {
-            "currentProbability": 0.004,
+            "currentProbability": 0.0085,
             "id": "christine-lagarde",
             "image": "images/christine-lagarde.png",
             "name": "Christine Lagarde"
@@ -49,7 +49,7 @@
             "name": "Cl\u00e9mentine Autain"
         },
         {
-            "currentProbability": 0.2805,
+            "currentProbability": 0.296,
             "id": "david-lisnard",
             "image": "images/david-lisnard.jpg",
             "name": "David Lisnard"
@@ -61,13 +61,13 @@
             "name": "Delphine Batho"
         },
         {
-            "currentProbability": 0.012,
+            "currentProbability": 0.0115,
             "id": "dominique-de-villepin",
             "image": "images/dominique-de-villepin.jpg",
             "name": "Dominique de Villepin"
         },
         {
-            "currentProbability": 0.0185,
+            "currentProbability": 0.0145,
             "id": "douard-philippe",
             "image": "images/douard-philippe.jpg",
             "name": "\u00c9douard Philippe"
@@ -115,7 +115,7 @@
             "name": "Fran\u00e7ois Bayrou"
         },
         {
-            "currentProbability": 0.0545,
+            "currentProbability": 0.0425,
             "id": "franois-hollande",
             "image": "images/franois-hollande.jpg",
             "name": "Fran\u00e7ois Hollande"
@@ -151,7 +151,7 @@
             "name": "Jean Lassalle"
         },
         {
-            "currentProbability": 0.085,
+            "currentProbability": 0.095,
             "id": "jean-luc-mlenchon",
             "image": "images/jean-luc-mlenchon.jpg",
             "name": "Jean-Luc M\u00e9lenchon"
@@ -169,7 +169,7 @@
             "name": "Jean-Michel Fauvergue"
         },
         {
-            "currentProbability": 0.0125,
+            "currentProbability": 0.013,
             "id": "jordan-bardella",
             "image": "images/jordan-bardella.jpg",
             "name": "Jordan Bardella"
@@ -319,7 +319,7 @@
             "name": "Sylvain Durif"
         },
         {
-            "currentProbability": 0.001,
+            "currentProbability": 0.0005,
             "id": "teddy-riner",
             "image": "images/teddy-riner.jpg",
             "name": "Teddy Riner"
@@ -418,7 +418,7 @@
     },
     "metadata": {
         "iconType": "image",
-        "lastUpdate": "2026-12-29T08:21:33Z",
+        "lastUpdate": "2026-12-30T07:57:45Z",
         "totalEntrants": 59
     }
 }
