@@ -49,7 +49,7 @@
             "name": "Cl\u00e9mentine Autain"
         },
         {
-            "currentProbability": 0.2965,
+            "currentProbability": 0.2915,
             "id": "david-lisnard",
             "image": "images/david-lisnard.jpg",
             "name": "David Lisnard"
@@ -67,13 +67,13 @@
             "name": "Dominique de Villepin"
         },
         {
-            "currentProbability": 0.0125,
+            "currentProbability": 0.0115,
             "id": "douard-philippe",
             "image": "images/douard-philippe.jpg",
             "name": "\u00c9douard Philippe"
         },
         {
-            "currentProbability": 0.0045,
+            "currentProbability": 0.0055,
             "id": "emmanuel-macron",
             "image": "images/emmanuel-macron.jpg",
             "name": "Emmanuel Macron"
@@ -115,7 +115,7 @@
             "name": "Fran\u00e7ois Bayrou"
         },
         {
-            "currentProbability": 0.0665,
+            "currentProbability": 0.0605,
             "id": "franois-hollande",
             "image": "images/franois-hollande.jpg",
             "name": "Fran\u00e7ois Hollande"
@@ -169,7 +169,7 @@
             "name": "Jean-Michel Fauvergue"
         },
         {
-            "currentProbability": 0.0125,
+            "currentProbability": 0.014,
             "id": "jordan-bardella",
             "image": "images/jordan-bardella.jpg",
             "name": "Jordan Bardella"
@@ -337,7 +337,7 @@
             "name": "Val\u00e9rie P\u00e9cresse"
         },
         {
-            "currentProbability": 0.0015,
+            "currentProbability": 0.0035,
             "id": "xavier-bertrand",
             "image": "images/xavier-bertrand.jpg",
             "name": "Xavier Bertrand"
@@ -418,7 +418,7 @@
     },
     "metadata": {
         "iconType": "image",
-        "lastUpdate": "2026-12-31T08:01:20Z",
+        "lastUpdate": "2027-01-01T08:14:21Z",
         "totalEntrants": 59
     }
 }
